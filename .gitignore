@@ -1,0 +1,12 @@
+.env*
+secrets/
+*.key
+*.pem
+node_modules/
+.idea/
+.vs/
+bin/
+obj/
+__pycache__/
+*.pyc
+.git/forge-gate/
